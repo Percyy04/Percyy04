@@ -37,7 +37,7 @@
 - **Tech:** Firebase, Cloud Storage, NodeJS  
 - **Tính năng:** Upload ảnh, metadata, thống kê, real-time database  
 - **Điểm mạnh BA:** phân tích luồng, mô hình dữ liệu, tối ưu quy trình check-in  
-- **Link:** _điền sau_
+- **Link:** : Update soon
 
 ---
 
@@ -53,7 +53,7 @@
 - **Tech:** UML, BRD, Use Case  
 - **Mô hình:** mô phỏng quy trình ERP (Procurement/HR/Inventory)  
 - **Vai trò BA:** Thiết kế tài liệu từ A–Z  
-- **Link:** _điền sau_
+- **Link:** Update soon
 
 ---
 
@@ -67,7 +67,7 @@
 
 ## 🎯 Mục tiêu 2025
 - Hoàn thiện portfolio BA/ERP (3 dự án).  
-- Đậu vị trí **Fresher Business Analyst** tại FPT IS.  
+- Đậu vị trí **Fresher Business Analyst**.  
 - Sau khi ra trường, chuyển sâu vào **ERP Consultant (SAP)**.
 
 ---
