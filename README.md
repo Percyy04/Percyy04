@@ -147,7 +147,7 @@ Full case studies on [dangtruongphat.cv/projects](https://dangtruongphat.cv/proj
 
 | Project | Year | Stack | Highlights | Links |
 | --- | --- | --- | --- | --- |
-| **Face Check-in AI** | 2025 | React · FastAPI · InsightFace | 150/220 event check-ins, −40% time, 95% confidence | [Case Study](https://dangtruongphat.cv/projects/face-checkin-ai) |
+| **Face Check-in AI** | 2025 | React · Flask · Node.js · InsightFace | 150/220 event check-ins, −40% time, 95% confidence | [Case Study](https://dangtruongphat.cv/projects/face-checkin-ai) · [Backend](https://github.com/Percyy04/backend-check-in-) · [AI API](https://github.com/Percyy04/docker-python-api) |
 | **Bóng Đá Dữ Liệu** | 2026 | Next.js 15 · PostgreSQL · Redis · R2 | 1M+ match/player rows, live score sync, cached SSR | [Case Study](https://dangtruongphat.cv/projects/bong-da-du-lieu) |
 | **AI Meeting Assistant** | 2026 | Whisper · pyannote · Ollama | 100% offline VI/EN meeting minutes, 0 VND cloud cost | [Case Study](https://dangtruongphat.cv/projects/ai-meeting-assistant) |
 | **MLN131 — "Dân tộc & Tôn giáo"** ![Private Repo][private-shield] | 2026 | React · Vite · Framer Motion | Interactive editorial web showcase on Netlify | [Live](https://dan-toc-va-ton-giao.netlify.app/) · [Case Study](https://dangtruongphat.cv/projects/vnr-van-de-dan-toc-ton-giao) |
