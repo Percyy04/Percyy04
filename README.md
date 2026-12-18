@@ -64,23 +64,27 @@ I'm **Đặng Trường Phát (Percy)** — working across **full-stack engineer
 
 ### Built With
 
-**Frontend**
+**Frontend & Mobile**
 
-[![Next.js][Next.js]][Next-url] [![React][React.js]][React-url] [![TypeScript][TypeScript.badge]][TypeScript-url] [![JavaScript][JavaScript.badge]][JavaScript-url] [![Tailwind CSS][Tailwind.badge]][Tailwind-url]
+[![Next.js][Next.js]][Next-url] [![React][React.js]][React-url] [![TypeScript][TypeScript.badge]][TypeScript-url] [![JavaScript][JavaScript.badge]][JavaScript-url] [![Tailwind CSS][Tailwind.badge]][Tailwind-url] [![Flutter][Flutter.badge]][Flutter-url]
 
 **Backend & Data**
 
-[![Node.js][Node.badge]][Node-url] [![Python][Python.badge]][Python-url] [![FastAPI][FastAPI.badge]][FastAPI-url] [![Java][Java.badge]][Java-url] [![Spring Boot][SpringBoot.badge]][SpringBoot-url] [![PostgreSQL][PostgreSQL.badge]][PostgreSQL-url] [![Redis][Redis.badge]][Redis-url] [![Supabase][Supabase.badge]][Supabase-url] [![Firebase][Firebase.badge]][Firebase-url]
+[![Node.js][Node.badge]][Node-url] [![Express][Express.badge]][Express-url] [![Python][Python.badge]][Python-url] [![FastAPI][FastAPI.badge]][FastAPI-url] [![Java][Java.badge]][Java-url] [![Spring Boot][SpringBoot.badge]][SpringBoot-url] [![PostgreSQL][PostgreSQL.badge]][PostgreSQL-url] [![MySQL][MySQL.badge]][MySQL-url] [![Prisma][Prisma.badge]][Prisma-url] [![Redis][Redis.badge]][Redis-url] [![Supabase][Supabase.badge]][Supabase-url] [![Firebase][Firebase.badge]][Firebase-url]
 
 **AI & Automation**
 
-[![Whisper][Whisper.badge]][Whisper-url] [![Ollama][Ollama.badge]][Ollama-url] [![Gemini][Gemini.badge]][Gemini-url]
+[![Whisper][Whisper.badge]][Whisper-url] [![Ollama][Ollama.badge]][Ollama-url] [![Gemini][Gemini.badge]][Gemini-url] [![n8n][n8n.badge]][n8n-url] [![OpenClaw][OpenClaw.badge]][OpenClaw-url]
 
 **Cloud, DevOps & Tools**
 
-[![Cloudflare][Cloudflare.badge]][Cloudflare-url] [![Docker][Docker.badge]][Docker-url] [![Linux][Linux.badge]][Linux-url] [![Git][Git.badge]][Git-url]
+[![Cloudflare][Cloudflare.badge]][Cloudflare-url] [![VPS][VPS.badge]][VPS-url] [![Nginx][Nginx.badge]][Nginx-url] [![Docker][Docker.badge]][Docker-url] [![Linux][Linux.badge]][Linux-url] [![Git][Git.badge]][Git-url] [![Postman][Postman.badge]][Postman-url] [![ngrok][ngrok.badge]][ngrok-url]
 
-**Practices:** RESTful APIs · BRD/SRS · SQL & Data Modeling · UML · Automated Testing · Local SEO & GEO
+**Enterprise**
+
+[![SAP BTP][SAPBTP.badge]][SAPBTP-url]
+
+**Practices:** RESTful APIs · BRD/SRS · SQL & Data Modeling · UML · Automated Testing · Local SEO & GEO · AI Agent Workflows / Agent Harnesses
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -237,8 +241,12 @@ Clear boundaries, reliable data operations, and pragmatic simplicity — *ưu ti
 [JavaScript-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 [Tailwind.badge]: https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white
 [Tailwind-url]: https://tailwindcss.com/
+[Flutter.badge]: https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white
+[Flutter-url]: https://flutter.dev/
 [Node.badge]: https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white
 [Node-url]: https://nodejs.org/
+[Express.badge]: https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white
+[Express-url]: https://expressjs.com/
 [Python.badge]: https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
 [Python-url]: https://www.python.org/
 [FastAPI.badge]: https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white
@@ -249,6 +257,10 @@ Clear boundaries, reliable data operations, and pragmatic simplicity — *ưu ti
 [SpringBoot-url]: https://spring.io/projects/spring-boot
 [PostgreSQL.badge]: https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white
 [PostgreSQL-url]: https://www.postgresql.org/
+[MySQL.badge]: https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white
+[MySQL-url]: https://www.mysql.com/
+[Prisma.badge]: https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white
+[Prisma-url]: https://www.prisma.io/
 [Redis.badge]: https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white
 [Redis-url]: https://redis.io/
 [Supabase.badge]: https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white
@@ -261,11 +273,25 @@ Clear boundaries, reliable data operations, and pragmatic simplicity — *ưu ti
 [Ollama-url]: https://ollama.com/
 [Gemini.badge]: https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white
 [Gemini-url]: https://ai.google.dev/
+[n8n.badge]: https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white
+[n8n-url]: https://n8n.io/
+[OpenClaw.badge]: https://img.shields.io/badge/OpenClaw-1A1A1A?style=for-the-badge&logoColor=FFB020
+[OpenClaw-url]: https://github.com/openclaw/openclaw
 [Cloudflare.badge]: https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white
 [Cloudflare-url]: https://www.cloudflare.com/
+[VPS.badge]: https://img.shields.io/badge/VPS-1A1A1A?style=for-the-badge&logo=linux&logoColor=FFB020
+[VPS-url]: https://dangtruongphat.cv/
+[Nginx.badge]: https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white
+[Nginx-url]: https://nginx.org/
 [Docker.badge]: https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white
 [Docker-url]: https://www.docker.com/
 [Linux.badge]: https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black
 [Linux-url]: https://www.linux.org/
 [Git.badge]: https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
 [Git-url]: https://git-scm.com/
+[Postman.badge]: https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white
+[Postman-url]: https://www.postman.com/
+[ngrok.badge]: https://img.shields.io/badge/ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white
+[ngrok-url]: https://ngrok.com/
+[SAPBTP.badge]: https://img.shields.io/badge/SAP_BTP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white
+[SAPBTP-url]: https://www.sap.com/products/technology-platform.html
