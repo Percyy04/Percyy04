@@ -1,53 +1,50 @@
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a id="readme-top"></a>
 
-<!-- PROJECT SHIELDS -->
-[![GitHub Followers][followers-shield]][followers-url]
-[![GitHub Stars][stars-shield]][stars-url]
-[![Portfolio][portfolio-shield]][portfolio-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-[![Email][email-shield]][email-url]
-
-<!-- PROFILE HEADER -->
-<br />
-<div align="center">
-  <a href="https://github.com/Percyy04">
-    <img src="https://avatars.githubusercontent.com/u/164123850?v=4" alt="Truong Phat's GitHub avatar" width="110" height="110" />
+<!-- BANNER -->
+<p align="center">
+  <a href="https://dangtruongphat.cv/">
+    <img src="assets/header-banner.svg" alt="Đặng Trường Phát (Percy) — Full-Stack Developer & Business Analyst" width="100%" />
   </a>
+</p>
 
-  <h3 align="center">Truong Phat (Percy)</h3>
+<!-- HIGH-SIGNAL SHIELDS -->
+<p align="center">
+  <a href="mailto:dangtruongphat.work@gmail.com"><img src="https://img.shields.io/badge/Open_to_Work-Freelance_%26_Full--Time-FFB020?style=for-the-badge&logo=checkmarx&logoColor=121212" alt="Open to Work" /></a>
+  <a href="https://dangtruongphat.cv/"><img src="https://img.shields.io/badge/Location-HCMC%2C_Vietnam-1A1A1A?style=for-the-badge&logo=googlemaps&logoColor=FFB020" alt="Ho Chi Minh City, Vietnam" /></a>
+  <a href="https://dangtruongphat.cv/"><img src="https://img.shields.io/badge/Portfolio-dangtruongphat.cv-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/phat-dang-truong/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:dangtruongphat.work@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-  <p align="center">
-    Full-Stack Developer &bull; Business Analysis &bull; System Design
-    <br />
-    I turn business requirements into practical web &amp; AI products, from user flows and APIs to deployable systems.
-    <br />
-    <a href="https://dangtruongphat.cv/"><strong>Explore My Portfolio &raquo;</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/Percyy04?tab=repositories">Repositories</a>
-    &middot;
-    <a href="https://www.dienlanhsonphat.io.vn/">Live Project</a>
-    &middot;
-    <a href="mailto:dangtruongphat.work@gmail.com">Contact Me</a>
-  </p>
-</div>
+<p align="center">
+  <a href="https://dangtruongphat.cv/"><strong>Explore Portfolio &raquo;</strong></a>
+  &middot;
+  <a href="https://github.com/Percyy04?tab=repositories">Repositories</a>
+  &middot;
+  <a href="https://www.dienlanhsonphat.io.vn/">Live Production</a>
+  &middot;
+  <a href="https://dangtruongphat.cv/llms.txt">LLMs.txt</a>
+  &middot;
+  <a href="mailto:dangtruongphat.work@gmail.com">Contact</a>
+</p>
 
 <!-- TABLE OF CONTENTS -->
 <details>
-  <summary>Table of Contents</summary>
+  <summary><strong>Table of Contents / Mục lục</strong></summary>
   <ol>
     <li>
-      <a href="#about-me">About Me</a>
+      <a href="#about-me">About Me / Giới thiệu</a>
       <ul>
-        <li><a href="#built-with">Built With</a></li>
+        <li><a href="#built-with">Built With / Công nghệ</a></li>
       </ul>
     </li>
-    <li><a href="#featured-projects">Featured Projects</a></li>
+    <li><a href="#featured-projects">Featured Projects / Dự án nổi bật</a></li>
     <li><a href="#more-case-studies">More Case Studies</a></li>
     <li><a href="#additional-project">Additional Project</a></li>
+    <li><a href="#contribution-activity">Contribution Activity</a></li>
     <li><a href="#engineering-approach">Engineering Approach</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact">Contact / Liên hệ</a></li>
     <li><a href="#acknowledgments">Acknowledgments</a></li>
   </ol>
 </details>
@@ -55,12 +52,13 @@
 <!-- ABOUT ME -->
 ## About Me
 
-I'm **Đặng Trường Phát (Percy)**, a developer working across **full-stack engineering**, **business analysis**, and **system design** in Ho Chi Minh City, Vietnam. I enjoy understanding the underlying business problem, translating it into clear technical specs, and shipping software that stays maintainable as it grows.
+I'm **Đặng Trường Phát (Percy)** — working across **full-stack engineering**, **business analysis**, and **system design** in Ho Chi Minh City.
+*Tôi kết hợp tư duy phân tích nghiệp vụ (BA) với lập trình full-stack để biến bài toán kinh doanh thành sản phẩm chạy thật, dễ bảo trì.*
 
-* **Engineering focus:** API design, transactional workflows, data modeling, Technical SEO/GEO, testing, and deployment.
-* **Product & BA skills:** requirement analysis, BRD/SRS, use cases, UML, wireframes, and user journeys.
-* **Background:** B.Sc. in IT (SAP-oriented) at **FPT University HCMC** (2022–2026); **BA Intern at FPT IS HCM** (2025); Technical Collaborator supporting **200+ live events** at FPTU PDP (2024–2026).
-* **Current direction:** product-oriented full-stack engineering with strong backend, AI integration, and architecture foundations.
+* **Engineering / Kỹ thuật:** API design, transactional workflows, data modeling, Technical SEO/GEO, testing & deployment.
+* **Product / Nghiệp vụ:** BRD/SRS, use cases, UML, wireframes & user journeys.
+* **Background / Nền tảng:** IT B.Sc. (SAP-oriented) at **FPT University HCMC** (2022–2026) · **BA Intern @ FPT IS HCM** (2025) · **200+ live events** @ FPTU PDP (2024–2026).
+* **Focus / Định hướng:** product-oriented full-stack, backend architecture & practical AI integration.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -68,78 +66,70 @@ I'm **Đặng Trường Phát (Percy)**, a developer working across **full-stack
 
 **Frontend**
 
-* [![Next.js][Next.js]][Next-url]
-* [![React][React.js]][React-url]
-* [![TypeScript][TypeScript.badge]][TypeScript-url]
-* [![JavaScript][JavaScript.badge]][JavaScript-url]
-* [![Tailwind CSS][Tailwind.badge]][Tailwind-url]
+[![Next.js][Next.js]][Next-url] [![React][React.js]][React-url] [![TypeScript][TypeScript.badge]][TypeScript-url] [![JavaScript][JavaScript.badge]][JavaScript-url] [![Tailwind CSS][Tailwind.badge]][Tailwind-url]
 
 **Backend & Data**
 
-* [![Node.js][Node.badge]][Node-url]
-* [![Python][Python.badge]][Python-url]
-* [![FastAPI][FastAPI.badge]][FastAPI-url]
-* [![Java][Java.badge]][Java-url]
-* [![Spring Boot][SpringBoot.badge]][SpringBoot-url]
-* [![PostgreSQL][PostgreSQL.badge]][PostgreSQL-url]
-* [![Redis][Redis.badge]][Redis-url]
-* [![Supabase][Supabase.badge]][Supabase-url]
-* [![Firebase][Firebase.badge]][Firebase-url]
+[![Node.js][Node.badge]][Node-url] [![Python][Python.badge]][Python-url] [![FastAPI][FastAPI.badge]][FastAPI-url] [![Java][Java.badge]][Java-url] [![Spring Boot][SpringBoot.badge]][SpringBoot-url] [![PostgreSQL][PostgreSQL.badge]][PostgreSQL-url] [![Redis][Redis.badge]][Redis-url] [![Supabase][Supabase.badge]][Supabase-url] [![Firebase][Firebase.badge]][Firebase-url]
 
-**Tools & Infrastructure**
+**AI & Automation**
 
-* [![Cloudflare][Cloudflare.badge]][Cloudflare-url]
-* [![Git][Git.badge]][Git-url]
-* [![Docker][Docker.badge]][Docker-url]
-* [![Linux][Linux.badge]][Linux-url]
+[![Whisper][Whisper.badge]][Whisper-url] [![Ollama][Ollama.badge]][Ollama-url] [![Gemini][Gemini.badge]][Gemini-url]
 
-**Practices:** RESTful APIs · Requirements Engineering (BRD/SRS) · SQL & Data Modeling · UML · Automated Testing · Local SEO & GEO
+**Cloud, DevOps & Tools**
+
+[![Cloudflare][Cloudflare.badge]][Cloudflare-url] [![Docker][Docker.badge]][Docker-url] [![Linux][Linux.badge]][Linux-url] [![Git][Git.badge]][Git-url]
+
+**Practices:** RESTful APIs · BRD/SRS · SQL & Data Modeling · UML · Automated Testing · Local SEO & GEO
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- FEATURED PROJECTS -->
 ## Featured Projects
 
-Selected repositories ordered by engineering depth and product relevance.
+Selected systems ordered by engineering depth and real-world relevance (*sắp xếp theo độ sâu kỹ thuật và giá trị thực tế*).
 
-### 01. [Dien Lanh Son Phat — Local Service Website](https://github.com/Percyy04/DIEN-LANH-SON-PHAT)
+### 01. [Dien Lanh Son Phat — Local Service Website](https://www.dienlanhsonphat.io.vn/)
 
-A production website for an operating refrigeration and air-conditioning service business in Phu Quoc, built to help customers discover services, explore products, and book consultations.
+Production website for a refrigeration & air-conditioning business in Phu Quoc (*website dịch vụ điện lạnh thực tế tại Phú Quốc*).
 
-* **Scope:** service & product catalog, SEO-oriented blog, structured data, `llms.txt`, and lead collection.
-* **Architecture:** statically exported Next.js pages, Cloudflare Workers request handling, and Supabase-backed content & lead data.
-* **Results:** 141 organic clicks, 2.45K GEO impressions, 5.8% CTR, avg. position 5.2 (Google Search Console).
+<p align="center">
+  <a href="https://www.dienlanhsonphat.io.vn/">
+    <img src="https://dangtruongphat.cv/assets/projects/dien-lanh-son-phat-geo.png" alt="Điện Lạnh Sơn Phát Google Search Console GEO/SEO chart" width="760" />
+  </a>
+</p>
+
+* **Scope:** service & product catalog, SEO/GEO blog, structured data, `llms.txt`, `pricing.md`, and lead booking.
+* **Architecture:** statically exported Next.js + Cloudflare Workers request handling + Supabase content & lead storage.
+* **Results (GSC):** `141` organic clicks · `2.45K` GEO impressions · `5.8%` CTR · avg. position `5.2`.
 * **Tech:** Next.js · React · TypeScript · Tailwind CSS · Cloudflare Workers · Supabase
 
-[**Source Code &raquo;**](https://github.com/Percyy04/DIEN-LANH-SON-PHAT) &middot; [**Live Website &raquo;**](https://www.dienlanhsonphat.io.vn/) &middot; [**Case Study &raquo;**](https://dangtruongphat.cv/projects/dien-lanh-son-phat)
+[**Live Website &raquo;**](https://www.dienlanhsonphat.io.vn/) &middot; [**Case Study &raquo;**](https://dangtruongphat.cv/projects/dien-lanh-son-phat) &middot; [**Source Code &raquo;**](https://github.com/Percyy04/DIEN-LANH-SON-PHAT)
 
-### 02. [Telegram Shop Bot — Automated Digital Commerce](https://github.com/Percyy04/Telegram_Shop_Bot)
+### 02. Telegram Shop Bot — Automated Digital Commerce ![Private Repo][private-shield]
 
-A Telegram-based order and payment workflow for digital inventory, complete with an admin interface and automated delivery logic.
+Automated Telegram ordering, payment, and digital inventory delivery system (*hệ thống bán hàng & giao hàng tự động qua Telegram*).
 
-* **Scope:** Telegram bot interaction, SePay payment webhooks, order & inventory management, and automated delivery.
-* **Engineering details:** signature & replay checks, PostgreSQL transactional stock reservations using row locks, explicit delivery state machine, and AES-256-GCM encryption for inventory data.
+* **Scope:** Telegram Bot UX, SePay payment webhooks, order/inventory admin, and automated fulfillment.
+* **Engineering details:** signature & replay verification, PostgreSQL transactional stock reservation with row locks, explicit delivery state machine, and AES-256-GCM encryption for inventory secrets.
 * **Tech:** Next.js · TypeScript · React · Supabase/PostgreSQL · Telegram Bot API · SePay · Vitest
 
-[**Source Code &raquo;**](https://github.com/Percyy04/Telegram_Shop_Bot)
+### 03. [HERIV — E-commerce MVP](https://heriv.netlify.app/) ![Private Repo][private-shield]
 
-### 03. [HERIV — E-commerce MVP](https://github.com/Percyy04/heriv-mvp)
+Online storefront & order management MVP for a youth accessories brand (*website bán hàng + quản trị đơn cho brand phụ kiện*).
 
-An e-commerce MVP codebase built for an accessories brand, covering the customer purchase journey, product management, and order operations.
-
-* **Scope:** storefront, backend structure, Firebase integration, and documented commerce workflows.
-* **Engineering details:** clear frontend/backend separation, state & query management, and requirements-driven MVP planning.
-* **Results:** 1,000+ visits within the first 3 months.
+* **Scope:** customer storefront, admin console, Firebase integration, and documented commerce flows.
+* **Results:** `1,000+` visits in the first 3 months.
 * **Tech:** React · Vite · JavaScript · Node.js · Firebase · TanStack Query · Zustand
 
-[**Source Code &raquo;**](https://github.com/Percyy04/heriv-mvp) &middot; [**Case Study &raquo;**](https://dangtruongphat.cv/projects/heriv)
+[**Live Demo &raquo;**](https://heriv.netlify.app/) &middot; [**Case Study &raquo;**](https://dangtruongphat.cv/projects/heriv)
 
 ### 04. [ME-QR — Browser-Based QR Code Generator](https://github.com/Percyy04/me-qr)
 
-A client-side QR generator featuring configurable styles, reusable templates, scan validation, and multi-format export.
+Client-side QR generator with presets, scan validation, and multi-format export (*công cụ tạo mã QR chạy hoàn toàn trên trình duyệt*).
 
-* **Scope:** multiple QR content types, presets, scan checking, local history, and PNG/SVG/PDF export.
-* **Engineering details:** in-browser Canvas/QR rendering, modular React components, and Vitest test coverage.
+* **Scope:** multiple QR payload types, reusable templates, scan checking, local history, and PNG/SVG/PDF export.
+* **Engineering details:** in-browser Canvas/QR rendering, modular React components, and Vitest coverage.
 * **Tech:** React · TypeScript · Vite · Tailwind CSS · jsQR · qr-code-styling · jsPDF · Vitest
 
 [**Source Code &raquo;**](https://github.com/Percyy04/me-qr)
@@ -149,14 +139,14 @@ A client-side QR generator featuring configurable styles, reusable templates, sc
 <!-- MORE CASE STUDIES -->
 ## More Case Studies
 
-Additional full-stack, data, and AI case studies documented on [dangtruongphat.cv/projects](https://dangtruongphat.cv/projects):
+Full case studies on [dangtruongphat.cv/projects](https://dangtruongphat.cv/projects):
 
-| Project | Year | Focus | Highlights |
-| --- | --- | --- | --- |
-| [Face Check-in AI](https://dangtruongphat.cv/projects/face-checkin-ai) | 2025 | React · FastAPI · InsightFace | 150/220 event check-ins via AI, −40% check-in time, 95% confidence |
-| [Bóng Đá Dữ Liệu](https://dangtruongphat.cv/projects/bong-da-du-lieu) | 2026 | Next.js 15 · PostgreSQL · Redis · R2 | 1M+ match & player rows, live score sync, cached SSR |
-| [AI Meeting Assistant](https://dangtruongphat.cv/projects/ai-meeting-assistant) | 2026 | Whisper · pyannote · Ollama | 100% offline VI/EN meeting minutes, 0 VND cloud token cost |
-| [VNR "Vấn đề Dân tộc & Tôn giáo"](https://dangtruongphat.cv/projects/vnr-van-de-dan-toc-ton-giao) | 2026 | React · Vite · Framer Motion · Netlify | Interactive editorial web showcase |
+| Project | Year | Stack | Highlights | Links |
+| --- | --- | --- | --- | --- |
+| **Face Check-in AI** | 2025 | React · FastAPI · InsightFace | 150/220 event check-ins, −40% time, 95% confidence | [Case Study](https://dangtruongphat.cv/projects/face-checkin-ai) |
+| **Bóng Đá Dữ Liệu** | 2026 | Next.js 15 · PostgreSQL · Redis · R2 | 1M+ match/player rows, live score sync, cached SSR | [Case Study](https://dangtruongphat.cv/projects/bong-da-du-lieu) |
+| **AI Meeting Assistant** | 2026 | Whisper · pyannote · Ollama | 100% offline VI/EN meeting minutes, 0 VND cloud cost | [Case Study](https://dangtruongphat.cv/projects/ai-meeting-assistant) |
+| **VNR "Dân tộc & Tôn giáo"** | 2026 | React · Vite · Framer Motion | Interactive editorial web showcase on Netlify | [Live](https://dan-toc-va-ton-giao.netlify.app/) · [Source](https://github.com/Percyy04/VNR_202) · [Case Study](https://dangtruongphat.cv/projects/vnr-van-de-dan-toc-ton-giao) |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -165,9 +155,26 @@ Additional full-stack, data, and AI case studies documented on [dangtruongphat.c
 
 ### [Smart Health Monitor — IoT Prototype](https://github.com/Percyy04/smart-health-monitor)
 
-A PlatformIO-based embedded prototype integrating heart-rate / SpO2 and temperature sensors, local display modules, and configurable alerts via Blynk.
+PlatformIO-based embedded prototype integrating heart-rate / SpO2 and temperature sensors with local display and Blynk alerts (*nguyên mẫu IoT đo nhịp tim/SpO2 & nhiệt độ*).
 
-* **Tech:** C++ · PlatformIO · NodeMCU · Blynk · MAX30102 · LM35
+**Tech:** C++ · PlatformIO · NodeMCU · Blynk · MAX30102 · LM35
+
+[**Source Code &raquo;**](https://github.com/Percyy04/smart-health-monitor)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- CONTRIBUTION ACTIVITY -->
+## Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Percyy04/Percyy04/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Percyy04/Percyy04/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Percyy04/Percyy04/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<p align="center"><sub>Auto-updated daily via GitHub Actions (<code>Platane/snk/svg-only@v3</code>).</sub></p>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -175,29 +182,29 @@ A PlatformIO-based embedded prototype integrating heart-rate / SpO2 and temperat
 ## Engineering Approach
 
 ```text
-Business problem & goals
+Business problem & goals  (Bài toán & mục tiêu)
            |
            v
-Requirements, use cases & data flows
+Requirements, use cases & data flows  (BRD/SRS & UML)
            |
            v
-Pragmatic architecture & API design
+Pragmatic architecture & API design  (Kiến trúc & API)
            |
            v
-Implementation, tests & delivery
+Implementation, tests & delivery  (Code, test & deploy)
            |
            v
-Monitoring, feedback & iteration
+Monitoring, feedback & iteration  (Theo dõi & tối ưu)
 ```
 
-My priority is to build **useful, understandable systems**: clear boundaries, reliable data operations, and enough architectural flexibility to evolve without unnecessary complexity.
+Clear boundaries, reliable data operations, and pragmatic simplicity — *ưu tiên hệ thống rõ ràng, ổn định, không over-engineering*.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- CONTACT -->
 ## Contact
 
-**Đặng Trường Phát (Percy)**
+**Đặng Trường Phát (Percy)** — *Freelance Full-Stack Developer & Business Analyst · TP. Hồ Chí Minh*
 
 * **Portfolio:** [dangtruongphat.cv](https://dangtruongphat.cv/)
 * **GitHub:** [github.com/Percyy04](https://github.com/Percyy04)
@@ -210,6 +217,7 @@ My priority is to build **useful, understandable systems**: clear boundaries, re
 ## Acknowledgments
 
 * [Best-README-Template](https://github.com/othneildrew/Best-README-Template)
+* [Platane/snk](https://github.com/Platane/snk)
 * [Img Shields](https://shields.io)
 * [Simple Icons](https://simpleicons.org)
 * [llmstxt.org](https://llmstxt.org)
@@ -218,16 +226,7 @@ My priority is to build **useful, understandable systems**: clear boundaries, re
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[followers-shield]: https://img.shields.io/github/followers/Percyy04?style=for-the-badge&logo=github&color=181717
-[followers-url]: https://github.com/Percyy04?tab=followers
-[stars-shield]: https://img.shields.io/github/stars/Percyy04?affiliations=OWNER&style=for-the-badge&color=FFB020
-[stars-url]: https://github.com/Percyy04?tab=stars
-[portfolio-shield]: https://img.shields.io/badge/Portfolio-dangtruongphat.cv-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white
-[portfolio-url]: https://dangtruongphat.cv/
-[linkedin-shield]: https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white
-[linkedin-url]: https://www.linkedin.com/in/phat-dang-truong/
-[email-shield]: https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white
-[email-url]: mailto:dangtruongphat.work@gmail.com
+[private-shield]: https://img.shields.io/badge/Private_Repo-292929?style=flat-square&logo=lock&logoColor=FFB020
 [Next.js]: https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
 [Next-url]: https://nextjs.org/
 [React.js]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
@@ -256,11 +255,17 @@ My priority is to build **useful, understandable systems**: clear boundaries, re
 [Supabase-url]: https://supabase.com/
 [Firebase.badge]: https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white
 [Firebase-url]: https://firebase.google.com/
+[Whisper.badge]: https://img.shields.io/badge/Whisper-1A1A1A?style=for-the-badge&logo=openai&logoColor=white
+[Whisper-url]: https://github.com/openai/whisper
+[Ollama.badge]: https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white
+[Ollama-url]: https://ollama.com/
+[Gemini.badge]: https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white
+[Gemini-url]: https://ai.google.dev/
 [Cloudflare.badge]: https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white
 [Cloudflare-url]: https://www.cloudflare.com/
-[Git.badge]: https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
-[Git-url]: https://git-scm.com/
 [Docker.badge]: https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white
 [Docker-url]: https://www.docker.com/
 [Linux.badge]: https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black
 [Linux-url]: https://www.linux.org/
+[Git.badge]: https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
+[Git-url]: https://git-scm.com/
