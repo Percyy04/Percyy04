@@ -150,7 +150,8 @@ Full case studies on [dangtruongphat.cv/projects](https://dangtruongphat.cv/proj
 | **Face Check-in AI** | 2025 | React · FastAPI · InsightFace | 150/220 event check-ins, −40% time, 95% confidence | [Case Study](https://dangtruongphat.cv/projects/face-checkin-ai) |
 | **Bóng Đá Dữ Liệu** | 2026 | Next.js 15 · PostgreSQL · Redis · R2 | 1M+ match/player rows, live score sync, cached SSR | [Case Study](https://dangtruongphat.cv/projects/bong-da-du-lieu) |
 | **AI Meeting Assistant** | 2026 | Whisper · pyannote · Ollama | 100% offline VI/EN meeting minutes, 0 VND cloud cost | [Case Study](https://dangtruongphat.cv/projects/ai-meeting-assistant) |
-| **VNR "Dân tộc & Tôn giáo"** | 2026 | React · Vite · Framer Motion | Interactive editorial web showcase on Netlify | [Live](https://dan-toc-va-ton-giao.netlify.app/) · [Source](https://github.com/Percyy04/VNR_202) · [Case Study](https://dangtruongphat.cv/projects/vnr-van-de-dan-toc-ton-giao) |
+| **MLN131 — "Dân tộc & Tôn giáo"** ![Private Repo][private-shield] | 2026 | React · Vite · Framer Motion | Interactive editorial web showcase on Netlify | [Live](https://dan-toc-va-ton-giao.netlify.app/) · [Case Study](https://dangtruongphat.cv/projects/vnr-van-de-dan-toc-ton-giao) |
+| **VNR_202 — Báo Nhân Dân 1961–1965** | 2026 | React 19 · Vite 8 · Framer Motion | Digital newspaper editorial, presentation mode & AI chatbot | [Source](https://github.com/Percyy04/VNR_202) |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
